@@ -1,0 +1,1 @@
+{"description":"A cat's one-line complaint about its human, for make.fun's Pets Complain: One Line, One Laugh bounty.","license":"MIT","name":"makefun-pets-complain","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
